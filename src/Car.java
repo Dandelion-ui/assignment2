@@ -23,6 +23,8 @@ abstract class Car implements Movable {
         }
     }
 
+
+
     public Car setPosition(int x, int y) {
         this.x = x;
         this.y = y;

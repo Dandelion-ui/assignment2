@@ -9,8 +9,8 @@ public class CarTest {
     }
 
     private static void testTurbo() {
-        Saab95 slowSaab = new Saab95(4, (double)125.0F, Color.red, "Saab95", false);
-        Saab95 fastSaab = new Saab95(4, (double)125.0F, Color.red, "Saab95", false);
+        Saab95 slowSaab = new Saab95(4, (double)125.0F, Color.red, "Saab95");
+        Saab95 fastSaab = new Saab95(4, (double)125.0F, Color.red, "Saab95");
         fastSaab.setTurboOn();
         slowSaab.setTurboOff();
         fastSaab.gas((double)0.5F);
@@ -50,7 +50,7 @@ public class CarTest {
     }
 
     private static void testBrake() {
-        Saab95 testSaab = new Saab95(2, (double)85.0F, Color.pink, "Saab95", false);
+        Saab95 testSaab = new Saab95(2, (double)85.0F, Color.pink, "Saab95");
         testSaab.currentSpeed = (double)10.0F;
         double speedBefore = testSaab.getCurrentSpeed();
         double var10000 = testSaab.currentSpeed;
